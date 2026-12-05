@@ -1,0 +1,7 @@
+Frontier Radio
+Copyright 2026 Frontier Radio contributors
+
+Licensed under the Apache License, Version 2.0.
+The cryptographic primitives are provided by the Python `cryptography` package
+and OpenSSL. The rate-1/2, constraint-length-7 convolutional code is the
+published CCSDS / NASA standard (generators 171 and 133, octal).
